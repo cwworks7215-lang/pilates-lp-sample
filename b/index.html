@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>B案｜初回体験LP見本（美容整体×マシンピラティス）</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&family=Noto+Sans+JP:wght@400;500&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--txt:#666;--head:#727171;--gold:#9f8a6c;--line:#e3ddd4;--beige:#f4efe8;--dark:#4a443d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"游ゴシック",YuGothic,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;font-size:14px;font-weight:500;color:var(--txt);background:#fff;line-height:2.2;letter-spacing:.08em}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.note{position:relative;z-index:40;background:#3d3a36;color:#fff;font-size:12px;text-align:center;padding:6px 12px;line-height:1.6;letter-spacing:.04em}
+.min{font-family:"Shippori Mincho",serif;font-weight:700;color:var(--head)}
+.cg{font-family:"Cormorant Garamond",serif;font-weight:400}
+/* ヘッダー：写真の上にロゴ、右上に小さな予約タブ */
+header{position:absolute;top:30px;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:flex-start;padding:22px 40px 0}
+.logo{font-family:"Cormorant Garamond";font-size:40px;line-height:1;color:#fff;text-shadow:0 0 16px rgba(0,0,0,.25)}
+.logo small{display:block;font-size:13px;font-style:italic;margin-top:6px;letter-spacing:.1em}
+.rsv{display:flex;gap:6px}
+.rsv a{display:block;width:124px;padding:6px 0 8px;text-align:center;font-family:"Noto Sans JP";font-size:11px;line-height:1.4;color:#fff;background:rgba(159,138,108,.92)}
+.rsv a b{display:block;font-family:"Cormorant Garamond";font-size:16px;font-weight:400;letter-spacing:.1em}
+.rsv a:last-child{background:rgba(255,255,255,.85);color:var(--dark)}
+/* 1 FV：全面写真＋左下のコピー */
+.fv{position:relative;height:min(100vh,860px);min-height:620px;overflow:hidden}
+.fv img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.fv:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(60,50,40,.45),rgba(60,50,40,0) 55%)}
+.fv .copy{position:absolute;left:7%;bottom:12%;z-index:2;color:#fff}
+.fv .copy .cg{font-size:22px;font-style:italic;letter-spacing:.12em}
+.fv .copy h1{font-family:"Shippori Mincho";font-weight:600;font-size:44px;line-height:1.6;letter-spacing:.14em;margin:10px 0 22px}
+.fv .copy p.p{font-family:"Noto Sans JP";font-size:15px;letter-spacing:.1em;border-top:1px solid rgba(255,255,255,.7);padding-top:16px;display:inline-block}
+.fv .copy p.p b{font-family:"Cormorant Garamond";font-size:38px;font-weight:400;margin:0 4px}
+/* 2 初回体験：参考の Information の組み（左に大きな英字・右に一覧） */
+.info{padding:150px 0 140px}
+.info .in{width:min(1040px,88%);margin:0 auto;display:grid;grid-template-columns:300px 1fr;gap:60px}
+.info .h .cg{font-size:52px;color:var(--head);line-height:1.1}
+.info .h p{font-family:"Noto Sans JP";font-size:15px;letter-spacing:2.1px;margin-top:14px}
+.info ul{list-style:none;border-top:1px solid var(--line)}
+.info li{display:grid;grid-template-columns:150px 1fr;border-bottom:1px solid var(--line);padding:24px 0}
+.info li span{font-family:"Noto Sans JP";color:var(--gold)}
+.info li strong{font-family:"Shippori Mincho";font-size:20px;color:#555;font-weight:600}
+.info li strong em{font-style:normal;font-family:"Cormorant Garamond";font-size:34px;color:var(--gold);margin:0 3px}
+.info .btn{display:flex;justify-content:space-between;align-items:center;margin-top:34px;background:var(--gold);color:#fff;padding:24px 34px;font-family:"Noto Sans JP";font-size:17px;letter-spacing:.15em}
+.info .btn:after{content:"";width:60px;height:1px;background:#fff;box-shadow:0 0 0 0 #fff}
+.ex{font-size:11px;color:#999;margin-top:12px;line-height:1.7}
+/* 3 お悩み：写真に重なる白い板 */
+.worry{position:relative;padding:0 0 140px}
+.worry .ph{width:62%;height:640px;overflow:hidden}.worry .ph img{width:100%;height:100%;object-fit:cover}
+.worry .board{position:absolute;right:0;top:90px;width:52%;background:#fff;padding:70px 7% 70px 70px}
+.worry .board h2{font-size:27px;letter-spacing:1.89px;line-height:1.7;margin-bottom:26px}
+.worry .board li{list-style:none;padding:10px 0 10px 28px;border-bottom:1px solid var(--line);position:relative;line-height:1.7}
+.worry .board li:before{content:"";position:absolute;left:4px;top:21px;width:8px;height:8px;border:1px solid var(--gold);transform:rotate(45deg)}
+/* 4 コンセプト：参考の字間の広い明朝＋右半分の白い面 */
+.concept{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:760px;background:var(--beige)}
+.concept .ph{overflow:hidden}.concept .ph img{width:100%;height:100%;object-fit:cover}
+.concept .tx{padding:110px 9% 90px;text-align:center;align-self:center}
+.concept .sp{font-family:"Shippori Mincho";font-weight:700;font-size:27px;letter-spacing:.6em;color:var(--head);padding-left:.6em}
+.concept .q{font-family:"Shippori Mincho";color:var(--gold);font-size:17px;margin:44px 0 10px}
+.concept p{line-height:2.4}
+/* 5〜6 特徴・理由：巨大な白抜き数字＋写真を端まで出すジグザグ */
+.sec-h{text-align:center;padding:150px 0 30px}
+.sec-h .cg{font-size:56px;color:var(--head);line-height:1}
+.sec-h p{font-family:"Noto Sans JP";font-size:15px;letter-spacing:2.1px;margin-top:16px}
+.zig{position:relative;display:grid;grid-template-columns:56% 1fr;align-items:center;margin-top:90px}
+.zig .ph{height:480px;overflow:hidden}.zig .ph img{width:100%;height:100%;object-fit:cover}
+.zig .tx{position:relative;padding:0 9% 0 70px}
+.zig .no{display:block;margin:0 0 6px -6px;font-family:"Cormorant Garamond";font-weight:300;font-size:150px;line-height:1;color:transparent;-webkit-text-stroke:1px #c9bba6;z-index:-1}
+.zig h3{font-family:"Shippori Mincho";font-size:28px;font-weight:700;letter-spacing:1.96px;color:#666;line-height:1.65;margin-bottom:20px}
+.zig h3 em{font-style:normal;color:var(--gold)}
+.zig .more{display:inline-block;margin-top:20px;color:var(--gold);font-family:"Cormorant Garamond";font-size:18px;border-bottom:1px solid var(--gold);line-height:1.4}
+.zig.r{grid-template-columns:1fr 56%}
+.zig.r .ph{order:2}.zig.r .tx{padding:0 70px 0 9%}
+
+/* 7 メニュー：参考のニュース見出し(金・24px)の組み */
+.menu{width:min(1100px,88%);margin:70px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:44px}
+.menu .ph{aspect-ratio:1/1.2;overflow:hidden}.menu img{width:100%;height:100%;object-fit:cover}
+.menu h3{font-family:"Noto Sans JP";font-size:22px;font-weight:500;color:var(--gold);margin:22px 0 4px;letter-spacing:.06em;line-height:1.5}
+.menu .t{font-family:"Cormorant Garamond";font-style:italic;font-size:17px;color:#999}
+.menu p{font-size:13px;margin-top:8px}
+/* 8 インストラクター：縦長写真＋縦書きの名前 */
+.staff{width:min(1000px,88%);margin:80px auto 0;display:grid;grid-template-columns:400px 60px 1fr;gap:40px;align-items:start}
+.staff .ph{aspect-ratio:3/4;overflow:hidden}.staff .ph img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.staff .v{writing-mode:vertical-rl;font-family:"Shippori Mincho";font-weight:700;font-size:28px;letter-spacing:.3em;color:var(--head);line-height:1.4}
+.staff .v small{font-size:13px;letter-spacing:.1em;color:var(--gold);margin-top:16px}
+.staff .tx{padding-top:30px}
+.staff .tx .cg{font-size:20px;font-style:italic;color:var(--gold)}
+.staff .tx h3{font-family:"Shippori Mincho";font-size:22px;color:#666;line-height:1.7;margin:10px 0 18px}
+.staff .tags{margin-top:20px;font-size:12px;line-height:2}
+.staff .tags span{display:inline-block;border:1px solid var(--line);padding:0 12px;margin:0 6px 6px 0}
+/* 9 スタジオ：横に流れる写真列 */
+.gal{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:6px;margin-top:70px;height:520px}
+.gal div{overflow:hidden;position:relative}.gal img{width:100%;height:100%;object-fit:cover}
+.gal p{position:absolute;left:20px;bottom:16px;color:#fff;font-family:"Shippori Mincho";font-size:16px;text-shadow:0 0 10px rgba(0,0,0,.5)}
+/* 10 流れ：細い罫の縦並び＋左に大きな英数字 */
+.flow{width:min(900px,88%);margin:70px auto 0;border-top:1px solid var(--line)}
+.flow .st{display:grid;grid-template-columns:140px 1fr 110px;align-items:center;border-bottom:1px solid var(--line);padding:30px 0}
+.flow .st .cg{font-size:46px;color:var(--gold);line-height:1}
+.flow .st .cg small{font-size:14px;letter-spacing:.2em;display:block;color:#aaa}
+.flow h3{font-family:"Shippori Mincho";font-size:21px;color:#666;font-weight:600;line-height:1.6}
+.flow p{font-size:13px;line-height:1.9}
+.flow .m{text-align:right;font-family:"Cormorant Garamond";font-size:24px;color:#999}
+/* 11 料金：ベージュ地に3列 */
+.price{background:var(--beige);margin-top:150px;padding:0 0 130px}
+.price .sec-h{padding-top:120px}
+.plans{width:min(1040px,88%);margin:50px auto 0;display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:0;background:#fff}
+.plans div{padding:44px 26px 40px;border-right:1px solid var(--line);text-align:center}
+.plans div:last-child{border-right:0}
+.plans h3{font-family:"Shippori Mincho";font-size:18px;color:#666;line-height:1.6}
+.plans .y{font-family:"Cormorant Garamond";font-size:46px;color:#555;line-height:1.3;margin:16px 0 6px}
+.plans .y small{font-family:"Noto Sans JP";font-size:12px}
+.plans p{font-size:12px;line-height:1.9}
+.plans .t1{background:var(--dark);color:#fff}
+.plans .t1 h3,.plans .t1 .y{color:#fff}
+.plans .t1 .y{color:#e6d4b8}
+.price .ex{width:min(1040px,88%);margin:14px auto 0}
+/* 12 声：大きな引用符 */
+.voice{width:min(1040px,88%);margin:70px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:50px}
+.voice div{position:relative;padding-top:50px}
+.voice div:before{content:"“";position:absolute;top:-24px;left:-6px;font-family:"Cormorant Garamond";font-size:110px;color:#ddd3c4;line-height:1}
+.voice h3{font-family:"Shippori Mincho";font-size:19px;color:#666;line-height:1.7;margin-bottom:12px}
+.voice p{font-size:13px}
+.voice .who{margin-top:16px;color:var(--gold);font-size:12px}
+/* 13 FAQ */
+.faq{width:min(900px,88%);margin:70px auto 0}
+.faq dl{border-top:1px solid var(--line);padding:26px 0}
+.faq dl:last-child{border-bottom:1px solid var(--line)}
+.faq dt{font-family:"Shippori Mincho";font-size:18px;color:#555;font-weight:600;padding-left:44px;position:relative;line-height:1.6}
+.faq dd{padding-left:44px;position:relative;margin-top:10px;font-size:13px}
+.faq dt:before,.faq dd:before{position:absolute;left:0;top:-6px;font-family:"Cormorant Garamond";font-size:28px;color:var(--gold)}
+.faq dt:before{content:"Q."}.faq dd:before{content:"A.";color:#bbb;top:-8px}
+/* 14 店舗：参考の Location（暗い写真の上に白文字） */
+.loc{position:relative;margin-top:150px;color:#fff;padding:110px 0}
+.loc>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.loc:before{content:"";position:absolute;inset:0;background:rgba(55,48,40,.72);z-index:1}
+.loc .in{position:relative;z-index:2;width:min(1040px,88%);margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.loc .cg{font-size:56px;line-height:1}
+.loc .in p.j{font-family:"Noto Sans JP";letter-spacing:2.1px;margin:10px 0 30px}
+.loc dl div{display:grid;grid-template-columns:110px 1fr;border-bottom:1px solid rgba(255,255,255,.3);padding:12px 0;font-size:13px}
+.loc dt{color:#e6d4b8}
+.loc .map{border:1px solid rgba(255,255,255,.5);height:320px;display:flex;align-items:center;justify-content:center;font-size:13px;color:#ddd}
+/* 15 CTA */
+.last{text-align:center;padding:130px 16px 140px}
+.last .sp{font-family:"Shippori Mincho";font-weight:700;font-size:27px;letter-spacing:.4em;color:var(--head);line-height:1.9}
+.last p{margin:18px 0 40px}
+.last a{display:inline-flex;justify-content:space-between;align-items:center;gap:40px;width:min(560px,100%);background:var(--gold);color:#fff;padding:28px 40px;font-family:"Noto Sans JP";font-size:19px;letter-spacing:.15em}
+.last a:after{content:"→";font-family:"Cormorant Garamond";font-size:26px}
+footer{text-align:center;font-size:11px;color:#999;padding:0 0 90px}
+.fix{display:none}
+@media (max-width:768px){
+  body{font-size:13px}
+  header{top:46px;padding:12px 16px 0}
+  .logo{font-size:28px}.logo small{font-size:11px}
+  .rsv a{width:88px;font-size:10px}.rsv a:last-child{display:none}
+  .fv{height:640px;min-height:0}
+  .fv:after{background:linear-gradient(0deg,rgba(60,50,40,.6),rgba(60,50,40,0) 60%)}
+  .fv .copy{left:16px;right:16px;bottom:40px}
+  .fv .copy h1{font-size:27px;letter-spacing:.1em}
+  .fv .copy .cg{font-size:17px}
+  .fv .copy p.p{font-size:13px}.fv .copy p.p b{font-size:30px}
+  .info{padding:90px 0}
+  .info .in{grid-template-columns:1fr;gap:26px;width:auto;margin:0 16px}
+  .info .h .cg{font-size:40px}
+  .info li{grid-template-columns:1fr;padding:18px 0}
+  .info li strong{font-size:17px}
+  .info .btn{padding:20px 22px;font-size:15px}
+  .worry{padding-bottom:90px}
+  .worry .ph{width:86%;height:340px}
+  .worry .board{position:relative;top:auto;width:auto;margin:-80px 0 0 16px;padding:40px 16px 30px 26px}
+  .worry .board h2{font-size:21px}
+  .concept{grid-template-columns:1fr;min-height:0}
+  .concept .ph{height:300px}
+  .concept .tx{padding:60px 16px}
+  .concept .sp{font-size:21px;letter-spacing:.35em}
+  .sec-h{padding:100px 16px 10px}.sec-h .cg{font-size:40px}
+  .zig,.zig.r{grid-template-columns:1fr;margin-top:60px}
+  .zig .ph,.zig.r .ph{order:0;height:280px;width:92%}
+  .zig.r .ph{margin-left:auto}
+  .zig .tx,.zig.r .tx{padding:40px 16px 0}
+  .zig .no,.zig.r .no{font-size:96px}
+  .zig h3{font-size:21px}
+  .menu{grid-template-columns:1fr;gap:40px;width:auto;margin:50px 16px 0}
+  .menu .ph{aspect-ratio:16/11}
+  .staff{grid-template-columns:1fr 48px;gap:16px;width:auto;margin:50px 16px 0}
+  .staff .tx{grid-column:1/3;padding-top:10px}
+  .staff .v{font-size:22px}
+  .gal{grid-template-columns:1fr 1fr;grid-template-rows:240px 180px;height:auto}
+  .gal div:first-child{grid-column:1/3}
+  .flow{width:auto;margin:50px 16px 0}
+  .flow .st{grid-template-columns:70px 1fr;padding:22px 0}
+  .flow .st .cg{font-size:34px}
+  .flow .m{grid-column:2;text-align:left;font-size:18px}
+  .flow h3{font-size:17px}
+  .price{margin-top:100px;padding-bottom:90px}
+  .price .sec-h{padding-top:80px}
+  .plans{grid-template-columns:1fr;width:auto;margin:36px 16px 0}
+  .plans div{border-right:0;border-bottom:1px solid var(--line);padding:30px 20px}
+  .plans .y{font-size:38px}
+  .price .ex{width:auto;margin:14px 16px 0}
+  .voice{grid-template-columns:1fr;gap:30px;width:auto;margin:50px 16px 0}
+  .faq{width:auto;margin:50px 16px 0}
+  .faq dt{font-size:16px}
+  .loc{margin-top:100px;padding:70px 0}
+  .loc .in{grid-template-columns:1fr;gap:30px;width:auto;margin:0 16px}
+  .loc .cg{font-size:40px}
+  .loc dl div{grid-template-columns:84px 1fr}
+  .loc .map{height:220px}
+  .last{padding:90px 16px 100px}
+  .last .sp{font-size:20px;letter-spacing:.2em}
+  .last a{padding:22px 24px;font-size:16px;gap:10px}
+  .fix{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;height:60px;align-items:center;justify-content:center;background:var(--gold);color:#fff;font-family:"Noto Sans JP";font-size:15px;letter-spacing:.1em}
+}
+</style>
+</head>
+<body>
+<div class="note">デザイン見本です。店名「Salon Lisse」は架空、料金・数値・お客様の声はすべて「例」です。写真はUnsplashのフリー素材。</div>
+<header>
+  <div class="logo">Salon Lisse<small>beauty body &amp; machine pilates</small></div>
+  <nav class="rsv"><a href="#last"><b>Trial</b>初回体験予約</a><a href="#price"><b>Price</b>料金を見る</a></nav>
+</header>
+
+<!-- 1 FV -->
+<div class="fv">
+  <img src="../img/fv2.jpg" alt="マシンピラティスのスタジオ">
+  <div class="copy">
+    <p class="cg">Reset, and move beautifully.</p>
+    <h1>整えて、しなやかに。<br>自分磨きのための<br>美容整体×ピラティス</h1>
+    <p class="p">初回体験 90分 <b>3,980</b>円（税込・例）</p>
+  </div>
+</div>
+
+<!-- 2 初回体験のご案内 -->
+<div class="info">
+  <div class="in">
+    <div class="h"><h2 class="cg">First Trial</h2><p>初回体験のご案内</p></div>
+    <div>
+      <ul>
+        <li><span>体験内容</span><strong>美容整体 30分 ＋ マシンピラティス 50分</strong></li>
+        <li><span>体験料金</span><strong>通常 8,800円 → <em>3,980</em>円</strong></li>
+        <li><span>当日入会特典</span><strong>入会金 <em>0</em>円 ＋ 姿勢分析シート</strong></li>
+        <li><span>持ち物</span><strong>手ぶらでOK（ウェア・タオル無料）</strong></li>
+      </ul>
+      <a class="btn" href="#last">初回体験を予約する</a>
+      <p class="ex">※金額・特典はすべて見本用の例です。</p>
+    </div>
+  </div>
+</div>
+
+<!-- 3 お悩み -->
+<div class="worry">
+  <div class="ph"><img src="../img/les4.jpg" alt="ストレッチする女性"></div>
+  <div class="board">
+    <h2 class="min">鏡に映る姿に、<br>こんな違和感はありませんか？</h2>
+    <ul>
+      <li>猫背・巻き肩で、写真の立ち姿が気になる</li>
+      <li>運動しても、脚やお腹のラインが変わらない</li>
+      <li>肩・腰の重さが、休んでも抜けない</li>
+      <li>ピラティスに興味はあるけれど、ついていけるか不安</li>
+      <li>産後から骨盤まわりが戻らない</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 4 コンセプト -->
+<div class="concept">
+  <div class="ph"><img src="../img/aroma.jpg" alt="サロンの空間"></div>
+  <div class="tx">
+    <h2 class="sp">整 え る 習 慣</h2>
+    <p class="q">「がんばる運動」ではなく、「整える時間」を。</p>
+    <p>ゆがみをゆるめて、正しく動かす。<br>通うたびに身体も気持ちも軽くなる、<br>自分磨きのための美容サロンです。</p>
+    <p class="q">「しなやかに、わたしらしく」</p>
+    <p>そんな毎日を応援するのが、<br>Salon Lisse の役目です。</p>
+  </div>
+</div>
+
+<!-- 5 特徴 / 6 理由 -->
+<div class="sec-h"><h2 class="cg">Features</h2><p>美容整体 × マシンピラティスの特徴と、選ばれる理由</p></div>
+<div class="zig">
+  <div class="ph"><img src="../img/seitai1.jpg" alt="美容整体"></div>
+  <div class="tx"><span class="no">01</span><h3>整体で整えてから<br><em>マシンで正しく動かす</em></h3><p>骨盤・肩甲骨のゆがみを手技でゆるめた直後にピラティスを行うため、正しい姿勢が身体に残りやすくなります。</p><a class="more" href="#menu">Menu →</a></div>
+</div>
+<div class="zig r">
+  <div class="ph"><img src="../img/les1.jpg" alt="マシンピラティス"></div>
+  <div class="tx"><span class="no">02</span><h3>初心者でもついていける<br><em>少人数のマシンレッスン</em></h3><p>リフォーマーのバネが動きを支えます。1レッスン最大4名（例）で、フォームまで一人ずつ確認します。</p></div>
+</div>
+<div class="zig">
+  <div class="ph"><img src="../img/studio1.jpg" alt="スタジオ"></div>
+  <div class="tx"><span class="no">03</span><h3>通うこと自体が楽しみになる<br><em>ホテルライクな空間</em></h3><p>白とベージュで統一したスタジオに、パウダールームとアメニティを完備。お仕事帰りにも立ち寄れます。</p></div>
+</div>
+
+<!-- 7 メニュー -->
+<div class="sec-h" id="menu"><h2 class="cg">Menu</h2><p>施術・レッスン内容</p></div>
+<div class="menu">
+  <div><div class="ph"><img src="../img/seitai2.jpg" alt="美容整体"></div><h3>美容整体</h3><p class="t">Body care ― 30min</p><p>骨盤・背骨・肩甲骨のバランスを整える手技。小顔・姿勢ケアにも（例）。</p></div>
+  <div><div class="ph"><img src="../img/les2.jpg" alt="グループレッスン"></div><h3>マシンピラティス</h3><p class="t">Group lesson ― 50min</p><p>お腹・ヒップ・脚のラインをつくる少人数レッスン。</p></div>
+  <div><div class="ph"><img src="../img/les3.jpg" alt="パーソナル"></div><h3>パーソナル</h3><p class="t">Private ― 50min</p><p>目的に合わせて1対1で組み立てます。産後ケアにも対応（例）。</p></div>
+</div>
+
+<!-- 8 インストラクター -->
+<div class="sec-h"><h2 class="cg">Instructor</h2><p>インストラクター紹介</p></div>
+<div class="staff">
+  <div class="ph"><img src="../img/staff.jpg" alt="インストラクター"></div>
+  <p class="v">佐藤 みお<small>（仮名）</small></p>
+  <div class="tx">
+    <p class="cg">Head Instructor</p>
+    <h3>「整えてから動かす」を、<br>いちばん近くでお手伝いします。</h3>
+    <p>整体師として骨格調整に携わったのち、マシンピラティスの指導資格を取得。施術とレッスンを同じ目線で組み立てています。</p>
+    <p class="tags"><span>マシンピラティス指導資格（例）</span><span>整体師（例）</span><span>姿勢改善</span><span>産後ケア</span></p>
+  </div>
+</div>
+
+<!-- 9 スタジオ -->
+<div class="sec-h"><h2 class="cg">Studio</h2><p>スタジオ・設備紹介</p></div>
+<div class="gal">
+  <div><img src="../img/studio3.jpg" alt="スタジオ"><p>リフォーマーのスタジオ</p></div>
+  <div><img src="../img/studio2.jpg" alt="小物"><p>レッスン用の小物</p></div>
+  <div><img src="../img/fv1.jpg" alt="レッスン"><p>自然光の入るフロア</p></div>
+</div>
+
+<!-- 10 流れ -->
+<div class="sec-h"><h2 class="cg">Flow</h2><p>初回体験の流れ</p></div>
+<div class="flow">
+  <div class="st"><p class="cg"><small>STEP</small>01</p><div><h3>ご来店・お着替え</h3><p>ウェア・タオルをご用意しています。</p></div><p class="m">10min</p></div>
+  <div class="st"><p class="cg"><small>STEP</small>02</p><div><h3>カウンセリング・姿勢分析</h3><p>お悩みを伺い、立ち姿を撮影して確認します。</p></div><p class="m">15min</p></div>
+  <div class="st"><p class="cg"><small>STEP</small>03</p><div><h3>美容整体 ＋ マシンピラティス</h3><p>ゆがみを整えてから、マシンで正しく動かします。</p></div><p class="m">55min</p></div>
+  <div class="st"><p class="cg"><small>STEP</small>04</p><div><h3>変化の確認・プランのご案内</h3><p>当日のご入会は必須ではありません。</p></div><p class="m">10min</p></div>
+</div>
+
+<!-- 11 料金 -->
+<div class="price" id="price">
+  <div class="sec-h"><h2 class="cg">Price</h2><p>料金・プラン</p></div>
+  <div class="plans">
+    <div class="t1"><h3>初回体験</h3><p class="y">3,980<small>円</small></p><p>美容整体＋ピラティス 90分</p></div>
+    <div><h3>月4回</h3><p class="y">15,400<small>円/月</small></p><p>グループレッスン 月4回</p></div>
+    <div><h3>月4回＋整体</h3><p class="y">22,000<small>円/月</small></p><p>レッスン月4回＋整体 月2回</p></div>
+    <div><h3>通い放題</h3><p class="y">26,400<small>円/月</small></p><p>グループレッスン 回数無制限</p></div>
+  </div>
+  <p class="ex">※料金はすべて税込の例です。</p>
+</div>
+
+<!-- 12 声 -->
+<div class="sec-h"><h2 class="cg">Voice</h2><p>お客様の声（例）</p></div>
+<div class="voice">
+  <div><h3>体験の帰り道、肩の軽さに驚きました。</h3><p>運動が苦手でも、マシンが支えてくれるので最後までついていけました。</p><p class="who">30代・会社員</p></div>
+  <div><h3>産後の骨盤まわりが、すっきりしてきました。</h3><p>整体とレッスンを同じ先生に見てもらえるのが安心です。</p><p class="who">40代・主婦</p></div>
+  <div><h3>立ち姿をほめられることが増えました。</h3><p>空間がきれいで、通うこと自体が楽しみです。</p><p class="who">20代・美容職</p></div>
+</div>
+
+<!-- 13 FAQ -->
+<div class="sec-h"><h2 class="cg">Q&amp;A</h2><p>よくあるご質問</p></div>
+<div class="faq">
+  <dl><dt>運動がまったく初めてでも大丈夫ですか？</dt><dd>はい。マシンのバネが動きを支えるので、運動が苦手な方でも無理なく始められます。</dd></dl>
+  <dl><dt>何を持っていけばいいですか？</dt><dd>ウェア・タオル・お水をご用意しています。手ぶらでお越しください。</dd></dl>
+  <dl><dt>体験当日に入会しないといけませんか？</dt><dd>いいえ。ご案内はしますが、当日のご入会は必須ではありません。</dd></dl>
+  <dl><dt>整体は痛くありませんか？</dt><dd>強い力でボキボキ鳴らす施術ではありません。力加減はその場で調整します。</dd></dl>
+</div>
+
+<!-- 14 店舗 -->
+<div class="loc">
+  <img src="../img/studio1.jpg" alt="">
+  <div class="in">
+    <div>
+      <h2 class="cg">Location</h2><p class="j">店舗情報・アクセス</p>
+      <dl>
+        <div><dt>店名</dt><dd>Salon Lisse（架空）</dd></div>
+        <div><dt>住所</dt><dd>大阪府大阪市○○区○○ 1-2-3 ○○ビル3F（例）</dd></div>
+        <div><dt>アクセス</dt><dd>○○駅 徒歩3分（例）</dd></div>
+        <div><dt>営業時間</dt><dd>10:00〜21:00（例）</dd></div>
+      </dl>
+    </div>
+    <div class="map">Googleマップを表示する枠</div>
+  </div>
+</div>
+
+<!-- 15 CTA -->
+<div class="last" id="last">
+  <h2 class="sp">まずは90分、<br>整う心地よさを。</h2>
+  <p>初回体験 3,980円（例）・手ぶらでOK・当日入会は不要</p>
+  <a href="#last">初回体験を予約する</a>
+</div>
+<footer>© Salon Lisse（デザイン見本・架空の店舗）</footer>
+<a class="fix" href="#last">初回体験を予約する →</a>
+</body>
+</html>
