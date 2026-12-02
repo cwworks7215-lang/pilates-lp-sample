@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C案｜初回体験LP見本（美容整体×マシンピラティス）</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400&family=Zen+Old+Mincho:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ded7d1;--bg2:#f7f6f4;--txt:#412e1c;--sub:#7a6654;--accent:#8c4f3f;--line:#c4b8ad;--dark:#2e241b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Zen Old Mincho","游明朝",YuMincho,"Hiragino Mincho ProN",serif;font-size:16px;color:var(--txt);background:var(--bg);letter-spacing:1.28px;line-height:2}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.en{font-family:"Josefin Sans",sans-serif;font-weight:300;text-transform:uppercase}
+.note{background:var(--dark);color:#fff;font-size:12px;text-align:center;padding:6px 12px;line-height:1.6;letter-spacing:.04em;font-family:sans-serif}
+/* ヘッダー：参考の英字＋日本語の2段ナビ */
+header{position:sticky;top:0;z-index:20;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:14px 40px;height:84px}
+.logo{border:1px solid var(--txt);width:56px;height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.logo b{font-family:"Josefin Sans";font-weight:300;font-size:26px}
+.logo small{font-family:"Josefin Sans";font-size:7px;letter-spacing:.15em;margin-top:4px}
+nav{display:flex;gap:30px}
+nav a{text-align:center;line-height:1.3}
+nav a b{display:block;font-family:"Josefin Sans";font-weight:400;font-size:12px;letter-spacing:.12em}
+nav a small{font-size:10px;color:var(--sub)}
+/* 右端に固定した縦の予約タブ（参考の TRIAL 体験予約） */
+.side{position:fixed;right:0;top:48%;z-index:30;width:64px;background:var(--accent);color:#fff;text-align:center;padding:16px 0 18px;border-radius:2px 0 0 2px}
+.side b{display:block;font-family:"Josefin Sans";font-weight:400;font-size:12px;letter-spacing:.15em}
+.side span{display:block;writing-mode:vertical-rl;margin:10px auto 0;font-size:15px;letter-spacing:.25em}
+/* 1 FV：はめ込みの写真＋左のコピー */
+.fv{display:grid;grid-template-columns:380px 1fr;padding:20px 40px 80px;align-items:center}
+.fv .copy{position:relative;z-index:2;padding-right:30px}
+.fv .side-t{font-family:"Josefin Sans";font-size:11px;line-height:1.7;color:var(--sub);letter-spacing:.06em;margin-bottom:40px}
+.fv .copy .en{font-size:50px;line-height:1.1;letter-spacing:.02em;text-transform:none}
+.fv .copy h1{font-weight:400;font-size:28.86px;line-height:1.7;margin-top:14px}
+.fv .copy p{margin-top:18px;font-size:15px}
+.fv .copy p b{font-family:"Josefin Sans";font-weight:300;font-size:42px;color:var(--accent);margin:0 4px;letter-spacing:0}
+.fv .ph{height:600px;border-radius:2px;overflow:hidden}
+.fv .ph img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+/* 2 初回体験：暗い全面帯に白文字（参考の ABOUT 帯） */
+.trial{position:relative;color:#fff;padding:140px 40px;overflow:hidden}
+.trial>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.trial:before{content:"";position:absolute;inset:0;background:rgba(40,30,20,.66);z-index:1}
+.trial .in{position:relative;z-index:2;max-width:960px;margin:0 auto}
+.trial .lb{font-family:"Josefin Sans";font-size:14px;letter-spacing:.1em}
+.trial h2{font-weight:400;font-size:28.86px;letter-spacing:2.3px;line-height:1.7;margin:16px 0 40px}
+.trial .row{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.4);border-bottom:1px solid rgba(255,255,255,.4)}
+.trial .row div{padding:30px 24px;border-right:1px solid rgba(255,255,255,.4)}
+.trial .row div:last-child{border-right:0}
+.trial .row .en{font-size:13px;letter-spacing:.15em;opacity:.8}
+.trial .row p.v{font-size:22.48px;line-height:1.6;margin-top:6px}
+.trial .row p.v b{font-family:"Josefin Sans";font-weight:300;font-size:40px;margin-right:2px}
+.trial .ex{font-size:12px;margin-top:14px;opacity:.8}
+.btn{display:block;width:min(720px,100%);margin:46px auto 0;padding:20px 24px;border:1px solid currentColor;border-radius:2px;text-align:center;font-size:22.48px;letter-spacing:1.8px;position:relative}
+.btn:after{content:"";position:absolute;right:28px;top:50%;width:40px;height:1px;background:currentColor}
+.btn.fill{background:var(--accent);border-color:var(--accent);color:#fff}
+/* セクション共通：参考の pad 160 / 英字見出し 46〜51px */
+.sec{padding:160px 40px}
+.sec.w{background:var(--bg2)}
+.sec .in{max-width:960px;margin:0 auto}
+.qh{font-family:"Josefin Sans";font-weight:300;font-size:46.6px;letter-spacing:1.28px;line-height:1.1}
+.sub-h{font-weight:400;font-size:28.86px;line-height:1.7;margin-top:14px}
+.center{text-align:center}
+/* 3 お悩み：番号つきの2段 */
+.worry{display:grid;grid-template-columns:1fr 1fr;gap:0 60px;margin-top:60px}
+.worry p{border-bottom:1px solid var(--line);padding:20px 0;display:flex;gap:20px;align-items:baseline}
+.worry p span{font-family:"Josefin Sans";font-size:14px;color:var(--sub)}
+.worry-a{margin-top:56px;font-size:22.48px;line-height:1.8}
+.worry-a b{font-weight:400;border-bottom:1px solid var(--txt)}
+/* 4 コンセプト：大きな写真と縦書き */
+.concept{display:grid;grid-template-columns:1fr 360px;gap:70px;align-items:center;margin-top:60px}
+.concept .ph{height:540px;border-radius:2px;overflow:hidden}.concept .ph img{width:100%;height:100%;object-fit:cover}
+.concept .tx{display:flex;flex-direction:row-reverse;gap:36px;height:460px}
+.concept .v{writing-mode:vertical-rl;font-size:28.86px;letter-spacing:.2em;line-height:1.6}
+.concept .tx p.b{writing-mode:vertical-rl;font-size:15px;line-height:2.3}
+/* 5 特徴：参考の3枚カード（写真上・タイトル28.86px） */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:70px}
+.cards .c{background:var(--bg2)}
+.cards .c .ph{aspect-ratio:4/3;overflow:hidden}.cards .c img{width:100%;height:100%;object-fit:cover}
+.cards .c .t{padding:26px 26px 32px}
+.cards .c .en{font-size:13px;color:var(--sub);letter-spacing:.14em}
+.cards .c h3{font-weight:400;font-size:28.86px;line-height:1.5;margin:4px 0 12px}
+.cards .c p{font-size:14px;line-height:2}
+/* 6 理由：左に見出し固定・右に3項目 */
+.reason{display:grid;grid-template-columns:360px 1fr;gap:60px}
+.reason ol{list-style:none;border-top:1px solid var(--line)}
+.reason li{border-bottom:1px solid var(--line);padding:34px 0;display:grid;grid-template-columns:90px 1fr;gap:10px}
+.reason li .n{font-family:"Josefin Sans";font-weight:300;font-size:51px;line-height:1}
+.reason li h3{font-weight:400;font-size:22.48px;line-height:1.6;margin-bottom:8px}
+.reason li p{font-size:14px}
+/* 7 プログラム：参考の BASIC / HIP&LEG の英字大見出しカード */
+.prog{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:70px}
+.prog .ph{height:400px;overflow:hidden;border-radius:2px}.prog img{width:100%;height:100%;object-fit:cover}
+.prog .en{font-size:40px;line-height:1.1;margin-top:20px;letter-spacing:.02em}
+.prog .ja{font-size:18px;margin-top:6px}
+.prog .m{font-family:"Josefin Sans";font-size:13px;color:var(--sub);letter-spacing:.12em}
+.prog p.d{font-size:14px;margin-top:10px}
+/* 8 インストラクター */
+.staff{display:grid;grid-template-columns:420px 1fr;gap:70px;align-items:center;margin-top:60px}
+.staff .ph{aspect-ratio:3/4;overflow:hidden;border-radius:2px}.staff .ph img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.staff .en{font-size:14px;letter-spacing:.15em;color:var(--sub)}
+.staff h3{font-weight:400;font-size:28.86px;margin:6px 0 20px;line-height:1.5}
+.staff h3 small{font-size:14px}
+.staff p{font-size:15px}
+.staff .lic{margin-top:24px;border-top:1px solid var(--line);font-size:14px}
+.staff .lic div{border-bottom:1px solid var(--line);padding:10px 0;display:grid;grid-template-columns:90px 1fr}
+/* 9 スタジオ：参考のパララックス帯＋2枚 */
+.band{height:420px;background:url(../img/studio1.jpg) center/cover fixed}
+.studio{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:60px}
+.studio .ph{height:380px;overflow:hidden;border-radius:2px}.studio img{width:100%;height:100%;object-fit:cover}
+.studio h3{font-weight:400;font-size:22.48px;margin-top:16px}
+.studio p{font-size:14px}
+/* 10 流れ：横並び4段（矢印なし・罫で区切る） */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);margin-top:70px;border-left:1px solid var(--line)}
+.flow div{border-right:1px solid var(--line);padding:0 22px 10px}
+.flow .en{font-size:13px;letter-spacing:.14em;color:var(--sub)}
+.flow .n{font-family:"Josefin Sans";font-weight:300;font-size:51px;line-height:1.1}
+.flow h3{font-weight:400;font-size:19px;line-height:1.6;margin:14px 0 8px;min-height:61px}
+.flow p{font-size:13px;line-height:1.9}
+.flow .t{margin-top:12px;font-family:"Josefin Sans";font-size:14px}
+/* 11 料金：白地の表 */
+.price{margin-top:60px;background:var(--bg2)}
+.price div{display:grid;grid-template-columns:1fr 1.4fr 200px;align-items:center;border-bottom:1px solid var(--line);padding:26px 34px}
+.price div:last-child{border-bottom:0}
+.price h3{font-weight:400;font-size:22.48px}
+.price p{font-size:14px}
+.price .y{text-align:right;font-family:"Josefin Sans";font-weight:300;font-size:36px;letter-spacing:0}
+.price .y small{font-family:"Zen Old Mincho";font-size:13px}
+.price .hl{background:var(--dark);color:#fff}
+.exn{font-size:12px;margin-top:14px;color:var(--sub)}
+/* 12 声：参考の INTERVIEW カード（横スクロール） */
+.voice{display:flex;gap:24px;overflow-x:auto;margin-top:60px;padding-bottom:16px;scroll-snap-type:x mandatory}
+.voice article{flex:0 0 330px;background:var(--bg2);padding:34px 30px;scroll-snap-align:start}
+.voice .en{font-size:12px;color:var(--sub);letter-spacing:.14em}
+.voice h3{font-weight:400;font-size:22.48px;line-height:1.6;margin:10px 0 14px}
+.voice p{font-size:14px}
+/* 13 FAQ */
+.faq{margin-top:60px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:26px 50px 26px 0;font-size:19px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"";position:absolute;right:8px;top:50%;width:16px;height:1px;background:var(--txt);box-shadow:0 0 0 0}
+.faq summary:before{content:"";position:absolute;right:15.5px;top:calc(50% - 7.5px);width:1px;height:16px;background:var(--txt)}
+.faq details[open] summary:before{display:none}
+.faq .a{padding:0 0 26px;font-size:15px}
+/* 14 店舗 */
+.shop{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-top:60px}
+.shop dl div{display:grid;grid-template-columns:110px 1fr;border-bottom:1px solid var(--line);padding:14px 0;font-size:15px}
+.shop dt{color:var(--sub)}
+.shop .map{background:#cfc6bd;display:flex;align-items:center;justify-content:center;min-height:320px;font-size:14px;color:var(--sub)}
+/* 15 CTA：参考の TAKE MACHINE PILATES 帯 */
+.last{position:relative;color:#fff;text-align:center;padding:90px 40px 100px}
+.last>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.last:before{content:"";position:absolute;inset:0;background:rgba(40,30,20,.6);z-index:1}
+.last .in{position:relative;z-index:2}
+.last .lb{font-family:"Josefin Sans";font-size:18px;letter-spacing:6.5px}
+.last h2{font-weight:400;font-size:28.86px;margin-top:20px;line-height:1.7}
+footer{background:var(--dark);color:#cbbfb3;text-align:center;font-size:12px;padding:30px 0 40px}
+@media (max-width:768px){
+  body{font-size:14px}
+  header{padding:10px 16px;height:64px}
+  nav{display:none}
+  .logo{width:44px;height:44px}.logo b{font-size:20px}
+  .side{top:auto;bottom:0;left:0;right:0;width:auto;display:flex;align-items:center;justify-content:center;gap:14px;padding:16px 0;border-radius:0}
+  .side span{writing-mode:horizontal-tb;margin:0;font-size:15px}
+  .fv{grid-template-columns:1fr;padding:0 16px 50px}
+  .fv .side-t{display:none}
+  .fv .ph{height:440px;order:-1}
+  .fv .copy{margin:26px 0 0}
+  .fv .copy .en{font-size:38px}
+  .fv .copy h1{font-size:22px}
+  .trial{padding:90px 16px}
+  .trial h2{font-size:21px}
+  .trial .row{grid-template-columns:1fr}
+  .trial .row div{border-right:0;border-bottom:1px solid rgba(255,255,255,.4);padding:20px 4px}
+  .trial .row div:last-child{border-bottom:0}
+  .btn{font-size:17px;padding:18px 50px 18px 16px}
+  .btn:after{right:16px;width:24px}
+  .sec{padding:100px 16px}
+  .qh{font-size:34px}
+  .sub-h{font-size:20px}
+  .worry{grid-template-columns:1fr;margin-top:36px}
+  .worry-a{font-size:18px}
+  .concept{grid-template-columns:1fr;gap:36px}
+  .concept .ph{height:320px}
+  .concept .tx{height:360px;justify-content:center}
+  .concept .v{font-size:22px}
+  .cards,.prog{grid-template-columns:1fr;gap:30px;margin-top:40px}
+  .cards .c h3{font-size:22px}
+  .prog .ph{height:260px}
+  .prog .en{font-size:32px}
+  .reason{grid-template-columns:1fr;gap:20px}
+  .reason li{grid-template-columns:60px 1fr;padding:24px 0}
+  .reason li .n{font-size:38px}
+  .reason li h3{font-size:18px}
+  .staff{grid-template-columns:1fr;gap:30px}
+  .staff .ph{width:80%;margin:0 auto}
+  .staff h3{font-size:22px}
+  .band{height:260px;background-attachment:scroll}
+  .studio{grid-template-columns:1fr}
+  .studio .ph{height:240px}
+  .flow{grid-template-columns:1fr;border-left:0;border-top:1px solid var(--line)}
+  .flow div{border-right:0;border-bottom:1px solid var(--line);padding:22px 0;display:grid;grid-template-columns:70px 1fr;column-gap:10px}
+  .flow .en{grid-column:1}.flow .n{grid-column:1;grid-row:2/5;font-size:40px}
+  .flow h3{min-height:0;margin:0 0 4px;grid-column:2;grid-row:1/3;font-size:17px}
+  .flow p,.flow .t{grid-column:2}
+  .price div{grid-template-columns:1fr auto;padding:20px 16px;gap:4px 10px}
+  .price p{grid-column:1/3;grid-row:2}
+  .price h3{font-size:17px}
+  .price .y{font-size:28px;grid-column:2;grid-row:1}
+  .voice article{flex-basis:84%}
+  .voice h3{font-size:18px}
+  .faq summary{font-size:16px}
+  .shop{grid-template-columns:1fr;gap:24px}
+  .shop dl div{grid-template-columns:86px 1fr;font-size:13px}
+  .shop .map{min-height:220px}
+  .last{padding:70px 16px 80px}
+  .last h2{font-size:18px}
+  footer{padding-bottom:90px}
+}
+</style>
+</head>
+<body>
+<div class="note">デザイン見本です。店名「Salon Lisse」は架空、料金・数値・お客様の声はすべて「例」です。写真はUnsplashのフリー素材。</div>
+<header>
+  <div class="logo"><b>L</b><small>SALON LISSE</small></div>
+  <nav>
+    <a href="#trial"><b>TRIAL</b><small>初回体験</small></a>
+    <a href="#feature"><b>FEATURE</b><small>特徴</small></a>
+    <a href="#program"><b>PROGRAM</b><small>メニュー</small></a>
+    <a href="#staff"><b>STAFF</b><small>講師</small></a>
+    <a href="#price"><b>PRICE</b><small>料金</small></a>
+    <a href="#flow"><b>FLOW</b><small>体験の流れ</small></a>
+    <a href="#faq"><b>FAQ</b><small>よくある質問</small></a>
+    <a href="#access"><b>ACCESS</b><small>アクセス</small></a>
+  </nav>
+</header>
+<a class="side" href="#last"><b>TRIAL</b><span>体験予約</span></a>
+
+<!-- 1 FV -->
+<div class="fv">
+  <div class="copy">
+    <p class="side-t">Reset your body, move with grace.<br>Beauty body care &amp; machine pilates salon.</p>
+    <p class="en">“Reset &amp; Move”</p>
+    <h1>整えて、動かす。<br>30分の美容整体と<br>50分のマシンピラティス</h1>
+    <p>初回体験<b>3,980</b>円（税込・例）</p>
+  </div>
+  <div class="ph"><img src="../img/fv1.jpg" alt="マシンピラティス"></div>
+</div>
+
+<!-- 2 初回体験 -->
+<div class="trial" id="trial">
+  <img src="../img/les2.jpg" alt="">
+  <div class="in">
+    <p class="lb">（FIRST TRIAL）</p>
+    <h2>はじめての方へ。<br>手ぶらで、90分の体験から。</h2>
+    <div class="row">
+      <div><p class="en">PRICE</p><p class="v"><b>3,980</b>円</p><p>通常 8,800円（例）</p></div>
+      <div><p class="en">TIME</p><p class="v"><b>90</b>分</p><p>整体30分＋レッスン50分ほか</p></div>
+      <div><p class="en">BENEFIT</p><p class="v">入会金 <b>0</b>円</p><p>体験当日のご入会で（例）</p></div>
+    </div>
+    <p class="ex">※金額・特典はすべて見本用の例です。ウェア・タオルは無料でお貸しします。</p>
+    <a class="btn" href="#last">体験レッスンを予約する</a>
+  </div>
+</div>
+
+<!-- 3 お悩み -->
+<div class="sec w">
+  <div class="in">
+    <h2 class="qh">“WORRIES”</h2>
+    <p class="sub-h">こんなお悩み、ありませんか？</p>
+    <div class="worry">
+      <p><span>01</span>猫背・巻き肩で、写真の立ち姿が気になる</p>
+      <p><span>02</span>運動しても、脚やお腹のラインが変わらない</p>
+      <p><span>03</span>デスクワークで肩・腰がずっと重い</p>
+      <p><span>04</span>運動が続かず、ジムをやめてしまった</p>
+      <p><span>05</span>ピラティスについていけるか不安</p>
+      <p><span>06</span>産後から骨盤まわりが戻らない</p>
+    </div>
+    <p class="worry-a">原因の多くは、<b>身体のゆがみ</b>と<b>使えていない筋肉</b>。<br>だから「整える」と「動かす」を、1回の中で両方行います。</p>
+  </div>
+</div>
+
+<!-- 4 コンセプト -->
+<div class="sec">
+  <div class="in">
+    <h2 class="qh">“CONCEPT”</h2>
+    <div class="concept">
+      <div class="ph"><img src="../img/aroma.jpg" alt="サロンの空間"></div>
+      <div class="tx">
+        <p class="v">わたしを整える<br>時間を、習慣に。</p>
+        <p class="b">がんばる運動ではなく、<br>ゆるめて、整えて、しなやかに動く。<br>通うたびに気持ちまで軽くなる、<br>自分磨きのための美容サロンです。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 5 特徴 -->
+<div class="sec w" id="feature">
+  <div class="in center">
+    <h2 class="qh">“BODY CARE × PILATES”</h2>
+    <p class="sub-h">美容整体×マシンピラティスの3つの効果</p>
+  </div>
+  <div class="in">
+    <div class="cards">
+      <div class="c"><div class="ph"><img src="../img/seitai1.jpg" alt="姿勢改善"></div><div class="t"><p class="en">POSTURE</p><h3>姿勢改善</h3><p>整体で骨盤と肩甲骨を整え、その姿勢をピラティスで支える筋肉をつくります。</p></div></div>
+      <div class="c"><div class="ph"><img src="../img/les1.jpg" alt="ボディメイク"></div><div class="t"><p class="en">BODY MAKE</p><h3>ボディメイク</h3><p>深層の筋肉から引き締め、お腹・ヒップ・脚のラインを整えます。</p></div></div>
+      <div class="c"><div class="ph"><img src="../img/les3.jpg" alt="コンディショニング"></div><div class="t"><p class="en">CONDITION</p><h3>巡りと軽さ</h3><p>こわばりをゆるめて動かすことで、肩や腰の重さを感じにくい身体へ。</p></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- 6 選ばれる理由 -->
+<div class="sec">
+  <div class="in reason">
+    <div><h2 class="qh">“REASON”</h2><p class="sub-h">Salon Lisse が<br>選ばれる理由</p></div>
+    <ol>
+      <li><p class="n">01</p><div><h3>施術とレッスンを同じ担当者が見る</h3><p>整体で分かった身体のクセを、そのままレッスンに反映します。</p></div></li>
+      <li><p class="n">02</p><div><h3>最大4名の少人数制（例）</h3><p>マシンの使い方からフォームまで、一人ずつ確認します。</p></div></li>
+      <li><p class="n">03</p><div><h3>駅から3分、ホテルライクな空間（例）</h3><p>パウダールーム・アメニティ完備。お仕事帰りにも通えます。</p></div></li>
+    </ol>
+  </div>
+</div>
+
+<!-- 7 施術・レッスン内容 -->
+<div class="sec w" id="program">
+  <div class="in">
+    <h2 class="qh">“PROGRAM”</h2>
+    <p class="sub-h">施術・レッスン内容</p>
+    <div class="prog">
+      <div><div class="ph"><img src="../img/seitai2.jpg" alt="美容整体"></div><p class="en">BODY CARE</p><p class="ja">美容整体</p><p class="m">30 MIN</p><p class="d">骨盤・背骨・肩甲骨のバランスを手技で整えます。</p></div>
+      <div><div class="ph"><img src="../img/les4.jpg" alt="グループ"></div><p class="en">GROUP</p><p class="ja">マシンピラティス</p><p class="m">50 MIN</p><p class="d">リフォーマーを使った少人数のレッスン。</p></div>
+      <div><div class="ph"><img src="../img/fv2.jpg" alt="パーソナル"></div><p class="en">PRIVATE</p><p class="ja">パーソナル</p><p class="m">50 MIN</p><p class="d">目的に合わせて1対1で。産後ケアにも（例）。</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- 8 インストラクター -->
+<div class="sec" id="staff">
+  <div class="in">
+    <h2 class="qh">“INSTRUCTOR”</h2>
+    <div class="staff">
+      <div class="ph"><img src="../img/staff.jpg" alt="インストラクター"></div>
+      <div>
+        <p class="en">HEAD INSTRUCTOR</p>
+        <h3>佐藤 みお<small>（仮名）</small></h3>
+        <p>整体師として骨格調整に携わったのち、マシンピラティスの指導資格を取得。「整えてから動かす」を一人ひとりに合わせて組み立てます。はじめての方こそ、安心してお越しください。</p>
+        <div class="lic"><div><span>資格</span><span>マシンピラティス指導資格・整体師（例）</span></div><div><span>得意</span><span>姿勢改善・産後の骨盤ケア</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 9 スタジオ -->
+<div class="band" role="img" aria-label="スタジオ"></div>
+<div class="sec w">
+  <div class="in">
+    <h2 class="qh">“STUDIO”</h2>
+    <p class="sub-h">スタジオ・設備紹介</p>
+    <div class="studio">
+      <div><div class="ph"><img src="../img/studio3.jpg" alt="スタジオ"></div><h3>リフォーマーのスタジオ</h3><p>自然光の入るフロアに4台を配置（例）。</p></div>
+      <div><div class="ph"><img src="../img/studio2.jpg" alt="小物"></div><h3>レッスン用の小物・更衣室</h3><p>パウダールーム・アメニティ完備。</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- 10 流れ -->
+<div class="sec" id="flow">
+  <div class="in">
+    <h2 class="qh">“FLOW”</h2>
+    <p class="sub-h">初回体験の流れ</p>
+    <div class="flow">
+      <div><p class="en">STEP</p><p class="n">01</p><h3>ご来店・<br>お着替え</h3><p>ウェア・タオルをご用意。</p><p class="t">10 MIN</p></div>
+      <div><p class="en">STEP</p><p class="n">02</p><h3>カウンセリング・<br>姿勢分析</h3><p>立ち姿を撮影して確認します。</p><p class="t">15 MIN</p></div>
+      <div><p class="en">STEP</p><p class="n">03</p><h3>美容整体＋<br>ピラティス</h3><p>整えてから正しく動かします。</p><p class="t">55 MIN</p></div>
+      <div><p class="en">STEP</p><p class="n">04</p><h3>変化の確認・<br>ご案内</h3><p>当日の入会は不要です。</p><p class="t">10 MIN</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- 11 料金 -->
+<div class="sec w" id="price">
+  <div class="in">
+    <h2 class="qh">“PRICE”</h2>
+    <p class="sub-h">料金・プラン</p>
+    <div class="price">
+      <div class="hl"><h3>初回体験</h3><p>美容整体＋マシンピラティス 90分</p><p class="y">3,980<small>円</small></p></div>
+      <div><h3>月4回</h3><p>グループレッスン 月4回</p><p class="y">15,400<small>円/月</small></p></div>
+      <div><h3>月4回＋整体</h3><p>レッスン月4回＋美容整体 月2回</p><p class="y">22,000<small>円/月</small></p></div>
+      <div><h3>通い放題</h3><p>グループレッスン 回数無制限</p><p class="y">26,400<small>円/月</small></p></div>
+    </div>
+    <p class="exn">※料金はすべて税込の例です。</p>
+  </div>
+</div>
+
+<!-- 12 声 -->
+<div class="sec">
+  <div class="in">
+    <h2 class="qh">“VOICE”</h2>
+    <p class="sub-h">お客様の声（例）</p>
+    <div class="voice">
+      <article><p class="en">30S / OFFICE WORKER</p><h3>体験の帰り道、肩の軽さに驚きました</h3><p>運動が苦手でも、マシンが支えてくれるので最後までついていけました。</p></article>
+      <article><p class="en">40S / HOMEMAKER</p><h3>産後の骨盤まわりがすっきり</h3><p>整体とレッスンを同じ先生に見てもらえるのが安心です。</p></article>
+      <article><p class="en">20S / BEAUTY STAFF</p><h3>立ち姿をほめられることが増えました</h3><p>空間がきれいで、通うこと自体が楽しみです。</p></article>
+      <article><p class="en">30S / NURSE</p><h3>夜勤明けでも通える時間帯がうれしい</h3><p>少人数なので、毎回フォームを見てもらえます。</p></article>
+    </div>
+    <p class="exn">※見本用の架空の声です。</p>
+  </div>
+</div>
+
+<!-- 13 FAQ -->
+<div class="sec w" id="faq">
+  <div class="in">
+    <h2 class="qh">“FAQ”</h2>
+    <p class="sub-h">よくあるご質問</p>
+    <div class="faq">
+      <details open><summary>運動がまったく初めてでも大丈夫ですか？</summary><p class="a">はい。マシンのバネが動きを支えるので、運動が苦手な方でも無理なく始められます。</p></details>
+      <details><summary>何を持っていけばいいですか？</summary><p class="a">ウェア・タオル・お水をご用意しています。手ぶらでお越しください。</p></details>
+      <details><summary>体験当日に入会しないといけませんか？</summary><p class="a">いいえ。ご案内はしますが、当日のご入会は必須ではありません。</p></details>
+      <details><summary>整体は痛くありませんか？</summary><p class="a">強い力でボキボキ鳴らす施術ではありません。力加減はその場で調整します。</p></details>
+    </div>
+  </div>
+</div>
+
+<!-- 14 店舗 -->
+<div class="sec" id="access">
+  <div class="in">
+    <h2 class="qh">“ACCESS”</h2>
+    <p class="sub-h">店舗情報・アクセス</p>
+    <div class="shop">
+      <dl>
+        <div><dt>店名</dt><dd>Salon Lisse（架空）</dd></div>
+        <div><dt>住所</dt><dd>大阪府大阪市○○区○○ 1-2-3 ○○ビル3F（例）</dd></div>
+        <div><dt>アクセス</dt><dd>○○駅 徒歩3分（例）</dd></div>
+        <div><dt>営業時間</dt><dd>10:00〜21:00（例）</dd></div>
+        <div><dt>定休日</dt><dd>不定休</dd></div>
+      </dl>
+      <div class="map">Googleマップを表示する枠</div>
+    </div>
+  </div>
+</div>
+
+<!-- 15 CTA -->
+<div class="last" id="last">
+  <img src="../img/les1.jpg" alt="">
+  <div class="in">
+    <p class="lb">TAKE A FIRST TRIAL</p>
+    <h2>まずは90分、<br>整える心地よさを体験してください。</h2>
+    <a class="btn fill" href="#last">体験レッスンを予約する</a>
+  </div>
+</div>
+<footer>© Salon Lisse（デザイン見本・架空の店舗）</footer>
+</body>
+</html>
